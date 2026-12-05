@@ -1,4 +1,4 @@
-<img width="404" height="529" alt="Screenshot 2026-12-06 022946" src="https://github.com/user-attachments/assets/93fc0fd2-e57d-44d2-b9ff-ab1b2ef372a5" /># EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
+EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
 | **Name:** |DHANUSRI B| **Reg. No.:** | 212226040108|
 |---|---|---|---|
